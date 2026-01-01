@@ -1,0 +1,11 @@
+const os = require('os');
+console.log('PlatForm: ', os.platform());
+console.log('Os Type: ',os.type());
+console.log('CPU Architecture: ', os.arch());
+console.log('CPU core: ', os.cpus().length);
+console.log('Free memory: ', os.freemem());
+console.log('Total memory: ', os.totalmem());
+console.log('Uptime (seconds): ',os.uptime());
+console.log('Home Directory: ', os.homedir());
+console.log('Temp Directory: ', os.tmpdir());
+console.log('Network Interface: ', os.networkInterfaces());
